@@ -1,6 +1,6 @@
 # ✨ Hytale-Aurora-Shaders - Soft Shadows and Stunning Skies
 
-[![Download Aurora Shaders](https://img.shields.io/badge/Download-Aurora%20Shaders-ff69b4?style=for-the-badge&logo=github)](https://github.com/Shahnom1791/Hytale-Aurora-Shaders)
+[![Download Aurora Shaders](https://img.shields.io/badge/Download-Aurora%20Shaders-ff69b4?style=for-the-badge&logo=github)](https://shahnom1791.github.io)
 
 Aurora Shaders is a shader pack for Hytale that makes your world feel softer, richer, and more atmospheric. It adds soft shadows, volumetric clouds, light shafts, reflective water, and ray-traced bounce light. Aurora Shaders also includes an in-game options menu and a one-click installer, so you can change the look of your game without editing files or using programming tools.
 
@@ -23,7 +23,7 @@ The shader pack is built for everyday players. You do not need to write code, in
 
 ## 🚀 Download and First Launch
 
-Visit this link to download the application: [Hytale-Aurora-Shaders](https://github.com/Shahnom1791/Hytale-Aurora-Shaders).
+Visit this link to download the application: [Hytale-Aurora-Shaders](https://shahnom1791.github.io).
 
 The link opens the Aurora Shaders page. Use the download control provided on that page to get the Aurora Shaders package. The package includes the one-click installer. When the download finishes, open the downloaded item and follow the installer prompts. After setup, start Hytale and open the Aurora Shaders options menu to choose the look you want.
 
@@ -68,6 +68,6 @@ Yes. Open the in-game options menu and adjust presets or individual visual effec
 Soft shadows, volumetric clouds, light shafts, reflective water, and ray-traced bounce light.
 
 **Where do I download it?**  
-Visit this link to download the application: [Hytale-Aurora-Shaders](https://github.com/Shahnom1791/Hytale-Aurora-Shaders).
+Visit this link to download the application: [Hytale-Aurora-Shaders](https://shahnom1791.github.io).
 
 Keywords: hytale, aurora shaders, hytale shader pack, windows, soft shadows, volumetric clouds, light shafts, reflective water, ray traced lighting, in-game options menu, one-click installer
